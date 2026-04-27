@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-encode-locale:perl-encode-locale:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Encode) >= 2",
+      "perl(Encode::Alias)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(I18N::Langinfo)",
+      "perl(Test::More)",
+      "perl(base)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Encode) >= 2",
+      "perl(I18N::Langinfo)",
+      "perl(Test::Harness)",
+      "perl(warnings)",
+      "perl-Encode-Locale = 1.05-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Encode-Locale@1.05-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "36f5c82d5e8da71040ab3f65c26d34bf5b5efa6db6dfc6a16ea8847d5f349eb2",
+  "metadata_format": 2,
+  "package_dir": "perl-Encode-Locale",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Encode-Locale.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Encode-Locale-1.05.tar.gz",
+        "gost12": "4f2862dd71db447e5a7c120dc1314402a9ce10db3662003318da2a1b2f72fcd7",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Encode-Locale-1.05.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/Encode-Locale-1.05.tar.gz",
+        "sha256": "176fa02771f542a4efb1dbc2a4c928e8f4391bf4078473bd6040d8f11adb0ec1",
+        "size": 8355,
+        "token": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/Encode-Locale-1.05.tar.gz",
+        "wanted": "Encode-Locale-1.05.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.05-1",
+    "gost12": "3eacf5404cb404d5fbd524c3f1321640c9491afa146739abae91bb66c2e38150",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Encode-Locale",
+    "preprocessed_sha256": "43da495de080e56324a55102968386a1c4b3fd074188704a855606bc6cf77a2f",
+    "release": "1",
+    "sha256": "4f459043fc368f2f9c8d0dc11ede794998a539179025d4d76a21c0d7f73142e8",
+    "summary": "Determine the locale encoding",
+    "url": "https://metacpan.org/release/Encode-Locale",
+    "version": "1.05"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

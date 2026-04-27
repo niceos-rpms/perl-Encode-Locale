@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Encode-Locale"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Encode-Locale",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Encode-Locale"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.05-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4f459043fc368f2f9c8d0dc11ede794998a539179025d4d76a21c0d7f73142e8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "36f5c82d5e8da71040ab3f65c26d34bf5b5efa6db6dfc6a16ea8847d5f349eb2"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Encode-Locale@1.05-1",
+      "type": "library",
+      "version": "1.05-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "176fa02771f542a4efb1dbc2a4c928e8f4391bf4078473bd6040d8f11adb0ec1"
+        }
+      ],
+      "name": "Encode-Locale-1.05.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/Encode-Locale-1.05.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Encode-Locale-1.05.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Encode-Locale"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Encode-Locale",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Encode-Locale"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.05-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4f459043fc368f2f9c8d0dc11ede794998a539179025d4d76a21c0d7f73142e8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "36f5c82d5e8da71040ab3f65c26d34bf5b5efa6db6dfc6a16ea8847d5f349eb2"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Encode-Locale@1.05-1",
+      "type": "library",
+      "version": "1.05-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Encode-Locale-1.05.tar.gz",
+      "gost12": "4f2862dd71db447e5a7c120dc1314402a9ce10db3662003318da2a1b2f72fcd7",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Encode-Locale-1.05.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/Encode-Locale-1.05.tar.gz",
+      "sha256": "176fa02771f542a4efb1dbc2a4c928e8f4391bf4078473bd6040d8f11adb0ec1",
+      "size": 8355,
+      "token": "https://cpan.metacpan.org/authors/id/G/GA/GAAS/Encode-Locale-1.05.tar.gz",
+      "wanted": "Encode-Locale-1.05.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Encode-Locale",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.05-1",
+    "name": "perl-Encode-Locale",
+    "release": "1",
+    "version": "1.05"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Encode-Locale.spec",
+    "gost12": "3eacf5404cb404d5fbd524c3f1321640c9491afa146739abae91bb66c2e38150",
+    "preprocessed_sha256": "43da495de080e56324a55102968386a1c4b3fd074188704a855606bc6cf77a2f",
+    "sha256": "4f459043fc368f2f9c8d0dc11ede794998a539179025d4d76a21c0d7f73142e8"
+  }
+}
